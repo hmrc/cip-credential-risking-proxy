@@ -1,3 +1,4 @@
 # Add all the application routes to the app.routes file
-->         /credential-risking-proxy    app.Routes
 ->         /                            health.Routes
+->         /                            app.Routes
+->         /credential-risking-proxy    app.Routes
